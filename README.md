@@ -8,9 +8,10 @@
 2. 公式サイトや募集要項を見ながら情報を埋める
 3. 下の一覧表に1行追加する
 
-## 保有資格
+## 保有資格・活動実績
 
-出願書類に書ける資格・検定は [qualifications.md](qualifications.md) にまとめている。
+- 出願書類に書ける資格・検定: [qualifications.md](qualifications.md)
+- 研究・開発の活動実績: [activities.md](activities.md)
 
 ## 学校一覧
 
