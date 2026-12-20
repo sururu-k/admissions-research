@@ -13,6 +13,10 @@
 - 出願書類に書ける資格・検定: [qualifications.md](qualifications.md)
 - 研究・開発の活動実績: [activities.md](activities.md)
 
+## 受験戦略
+
+学力より実績で勝負する方針・方式の選び方: [strategy.md](strategy.md)
+
 ## 学校一覧
 
 全国版の候補大学マスターリスト: [schools/university-master-list.md](schools/university-master-list.md)
