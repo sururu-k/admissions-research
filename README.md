@@ -22,6 +22,8 @@
 全国版の候補大学マスターリスト: [schools/university-master-list.md](schools/university-master-list.md)
 (情報系・人類/人間科学系の大学+短大、偏差値目安、総合型選抜の有無、要項・過去問・偏差値の資料場所)
 
+学力試験の有無・募集要項の実調査(約20校・要項ベース): [schools/exam-requirements.md](schools/exam-requirements.md)
+
 | 学校 | 種類 | 選抜名 | 出願時期 | 志望度 | 状況 | 詳細 |
 |------|------|--------|----------|--------|------|------|
 | | | | | | | |
